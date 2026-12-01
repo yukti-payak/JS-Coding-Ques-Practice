@@ -2460,6 +2460,22 @@ console.log(maxSubArray(arr));
     saveAndRender();
   </script>
 </body>
+
+
+      
+let arr = [1, 2, 3, 2, 4, 2, 5, 1];
+
+let target = 2;
+let count = 0;
+
+for (let i = 0; i < arr.length; i++) {
+    if (arr[i] === target) {
+        count++;
+    }
+}
+
+console.log("Frequency of", target, "is:", count);
+
 </html>
 
 
