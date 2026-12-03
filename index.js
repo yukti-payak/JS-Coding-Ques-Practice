@@ -2495,6 +2495,24 @@ function containsDuplicate(nums) {
     return false;
 }
 
+
+function onlyDigits(str) {
+
+    for (let i = 0; i < str.length; i++) {
+
+        if (str[i] < '0' || str[i] > '9') {
+            return false;
+        }
+    }
+
+    return str.length > 0;
+}
+
+console.log(onlyDigits("12345"));  
+console.log(onlyDigits("123a5"));  
+console.log(onlyDigits("123 45")); 
+console.log(onlyDigits("9876"));   
+
 console.log(containsDuplicate([1, 2, 3, 1])); 
 console.log(containsDuplicate([1, 2, 3, 4])); 
 console.log(containsDuplicate([1, 1, 2, 3, 3])); 
