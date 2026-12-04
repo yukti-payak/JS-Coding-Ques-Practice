@@ -2517,3 +2517,20 @@ console.log(containsDuplicate([1, 2, 3, 1]));
 console.log(containsDuplicate([1, 2, 3, 4])); 
 console.log(containsDuplicate([1, 1, 2, 3, 3])); 
 
+
+
+function removeSpaces(str) {
+    let result = "";
+
+    for (let i = 0; i < str.length; i++) {
+
+        if (str[i] !== " ") {
+            result += str[i];
+        }
+    }
+
+    return result;
+}
+
+console.log(removeSpaces("hello world javascript"));
+
